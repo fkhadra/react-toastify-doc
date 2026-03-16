@@ -24,7 +24,7 @@ function App(){
   return (
     <div>
       <button onClick={notify}>Click on me a lot!</button>
-      <ToastContainer limit={3}>
+      <ToastContainer limit={3} />
     </div>
   )
 }
@@ -53,7 +53,7 @@ function App(){
   return (
     <div>
       <button onClick={notify}>Click on me a lot!</button>
-      <ToastContainer limit={3}>
+      <ToastContainer limit={3} />
     </div>
   )
 }
