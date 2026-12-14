@@ -18,6 +18,8 @@ In short, react-toastify should be able to blend in any design system.
 
 The stylesheet is now injected automatically, so you no longer need to import it. The CSS file is still exported by the library.
 
+In v11.1, the standard `ToastContainer` injects the stylesheet when it mounts on React 18 or React 19. The `react-toastify/unstyled` entry point does not inject the stylesheet.
+
 ```tsx
   import { ToastContainer, toast } from 'react-toastify';
 
